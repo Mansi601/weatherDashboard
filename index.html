@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.29.2/feather.min.js" integrity="sha512-zMm7+ZQ8AZr1r3W8Z8lDATkH05QG5Gm2xc6MlsCdBz9l6oE8Y7IXByMgSm/rdRQrhuHt99HAYfMljBOEZ68q5A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script></head>
+<body>
+
+    <div class="sidebar">
+        <div class="search-box">
+            <input type="text" placeholder="enter a city name">
+            <button><img src="search.png"></button>
+        </div>
+        <div class="current-weather">
+            <div class="temp">33°c</div>
+            <div class="weather-icon">
+                <img src="clouds.png">
+            </div>
+            <div class="weather-desc">
+                <p class="condition">Cloudy</p>
+            </div>
+            <div class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                <p class="city">Jaipur, </p>
+                <p class="country">IN</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-box">
+        <div class="main-content">
+            <h1 class="section-title">Today's Highlights</h1>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-title">Humidity</div>
+                    <i class="fa-solid fa-water"></i>
+                    <div class="card-value" id="humidity">65</div>
+                    <div class="card-unit">%</div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Wind Speed</div>
+                    <i class="fa-solid fa-wind"></i>
+                    <div class="card-value" id="wind-speed">5</div>
+                    <div class="card-unit">km/h</div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Sunrise & Sunset</div>
+                    <div class="card-value">
+                        <div class="rise-time time">
+                            <i data-feather="sunrise" class="feather-icons"></i>
+                            <p> 6:45</p>
+                            <div class="card-unit">A.M.</div>
+                        </div>
+                        <div class="set-time time">
+                            <i data-feather="sunset" class="feather-icons"></i>
+                            <p class>19:45</p>
+                            <div class="card-unit">P.M.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Clouds</div>
+                    <i class="fa-solid fa-cloud"></i>
+                    <div class="card-value" id="cloud">6</div>
+                    <div class="card-unit">%</div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Visibility</div>
+                    <i class="fa-solid fa-eye"></i>
+                    <div class="card-value" id="visibility">6.3</div>
+                    <div class="card-unit">Km</div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Pressure</div>
+                    <i class="fa-solid fa-gauge"></i>
+                    <div class="card-value" id="pressure">1021</div>
+                    <div class="card-unit">hPa</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="next-week">
+            <h1 class="section-title">Forecast</h1>
+            <div class="forecast-cards">
+
+                <div class="forecast-card">
+                    <div class="forecast-day">Monday</div>
+                    <div class="forecast-icon">
+                        <img src="https://openweathermap.org/img/wn/01d.png">
+                    </div>
+                    <div class="forecast-msg">clear</div>
+                    <div class="forecast-temp">
+                        <p class="max-temp">75°</p>
+                        <p class="min-temp">62°</p>
+                    </div>
+                </div>
+
+                <div class="forecast-card">
+                    <div class="forecast-day">Monday</div>
+                    <div class="forecast-icon">
+                        <img src="https://openweathermap.org/img/wn/01d.png">
+                    </div>
+                    <div class="forecast-msg">clear</div>
+                    <div class="forecast-temp">
+                        <p class="max-temp">75°</p>
+                        <p class="min-temp">62°</p>
+                    </div>
+                </div>
+
+                <div class="forecast-card">
+                    <div class="forecast-day">Monday</div>
+                    <div class="forecast-icon">
+                        <img src="https://openweathermap.org/img/wn/01d.png">
+                    </div>
+                    <div class="forecast-msg">clear</div>
+                    <div class="forecast-temp">
+                        <p class="max-temp">75°</p>
+                        <p class="min-temp">62°</p>
+                    </div>
+                </div>
+
+                <div class="forecast-card">
+                    <div class="forecast-day">Monday</div>
+                    <div class="forecast-icon">
+                        <img src="https://openweathermap.org/img/wn/01d.png">
+                    </div>
+                    <div class="forecast-msg">clear</div>
+                    <div class="forecast-temp">
+                    <p class="max-temp">75°</p>
+                        <p class="min-temp">62°</p>
+                    </div>
+                </div>
+
+                <div class="forecast-card">
+                    <div class="forecast-day">Monday</div>
+                    <div class="forecast-icon">
+                        <img src="https://openweathermap.org/img/wn/01d.png">
+                    </div>
+                    <div class="forecast-msg">clear</div>
+                    <div class="forecast-temp">
+                        <p class="max-temp">75°</p>
+                        <p class="min-temp">62°</p>
+                    </div>
+                </div>
+
+                <div class="forecast-card">
+                    <div class="forecast-day">Monday</div>
+                    <div class="forecast-icon">
+                        <img src="https://openweathermap.org/img/wn/01d.png">
+                    </div>
+                    <div class="forecast-msg">clear</div>
+                    <div class="forecast-temp">
+                    <p class="max-temp">75°</p>
+                        <p class="min-temp">62°</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>feather.replace();</script>
+</body>
+</html>
